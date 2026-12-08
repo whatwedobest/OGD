@@ -119,7 +119,7 @@ def footer(root):
 <div class="footer-col"><strong>Company</strong><a href="{root}about/">About</a><a href="{root}resources/">Resources</a><a href="{root}contact/">Contact</a><a href="{s['booking']}" rel="noopener" target="_blank">Book a Call</a></div>
 <div class="footer-col"><strong>Contact</strong><span>Corporate Offices<br>{s['city']}, {s['region']} {s['postal']}</span><a href="tel:{s['phone_href']}">{s['phone']}</a><a href="mailto:{s['email']}">{s['email']}</a></div>
 </div>
-<div class="wrap footer-bottom"><span>© 2026 OpenGate Data. All rights reserved. · <a href="{root}privacy-policy/">Privacy Policy</a> · <a href="{root}terms/">Terms &amp; Conditions</a></span><div class="social">{social}</div></div>
+<div class="wrap footer-bottom"><span>© 2026 OpenGate Data. All rights reserved. · <a href="{root}privacy-policy/">Privacy Policy</a> · <a href="{root}terms/">Terms &amp; Conditions</a> • Branding, Website Design, Development and Maintenance by <a href="https://whatwedobest.com" target="_blank" rel="noopener">wwdb integrated marketing</a></span><div class="social">{social}</div></div>
 <div class="wrap footer-disclosure">OpenGate Data works with brokers, ISOs and referral partners. Gateway Consolidators is a service brand of OpenGate Data; it is not a lender and does not make loans. Submitting a file is not an approval, and no outcome, payment reduction, timeline or commission is guaranteed. Information on this site is not legal, tax or financial advice.</div>
 </footer>"""
 
