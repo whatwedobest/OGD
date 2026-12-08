@@ -42,7 +42,7 @@ SITE = {
 }
 
 # Beta: every page carries noindex and a review ribbon until launch. Flip to False at launch.
-BETA = True
+BETA = False
 ASSET_VERSION = "1"
 
 NAV_SOLUTIONS = [
@@ -189,6 +189,8 @@ def render(src: Path):
 <meta name="description" content="{html.escape(meta['description'])}">
 {robots}
 <link rel="canonical" href="{canonical}">
+<script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OpenGate Data">
 <meta property="og:title" content="{html.escape(meta['title'])}">
