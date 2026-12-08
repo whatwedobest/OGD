@@ -353,3 +353,11 @@ p { margin: 0; }
 .footer-disclosure { font-size: 12px; line-height: 1.6; color: var(--muted); padding-bottom: 32px; max-width: 980px; }
 @media (max-width: 960px) { .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); } .footer-brand { grid-column: 1 / -1; } }
 @media (max-width: 520px) { .footer-top { grid-template-columns: 1fr; } .section { padding-top: 72px; padding-bottom: 72px; } .form { padding: 24px 18px; } }
+
+/* ---------- Legal pages ---------- */
+.legal h2 { font-size: clamp(24px, 2.4vw, 30px); margin: 48px 0 12px; }
+.legal h3 { font-size: 20px; margin: 32px 0 10px; color: var(--ink); }
+.legal h4 { font-size: 16px; margin: 20px 0 8px; color: var(--ink); }
+.legal ul { margin: 12px 0 16px; }
+.legal li + li { margin-top: 6px; }
+.legal ul + p, .legal h3 + p, .legal h4 + p { margin-top: 0; }
